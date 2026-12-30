@@ -6,14 +6,8 @@ Before implementation, read [CONTRIBUTING.md](CONTRIBUTING.md), the [development
 
 ## Agent skills
 
-### Issue tracker
+Shared agent workflow conventions live in [petohorvath/meta](https://github.com/petohorvath/meta/tree/main/docs/agents) (`meta/docs/agents/` at the devnix-labs workspace root): [issue-tracker.md](https://github.com/petohorvath/meta/blob/main/docs/agents/issue-tracker.md), [triage-labels.md](https://github.com/petohorvath/meta/blob/main/docs/agents/triage-labels.md), and [domain.md](https://github.com/petohorvath/meta/blob/main/docs/agents/domain.md). Repository-specific settings:
 
-Issues and specs live in GitHub Issues for `petohorvath/nixos-registry`. Before ticket operations, read `docs/agents/issue-tracker.md`.
-
-### Triage labels
-
-Triage uses the five default labels. Before applying triage roles, read `docs/agents/triage-labels.md`.
-
-### Domain docs
-
-Single-context layout: root `GLOSSARY.md` and `docs/adr/`. Before exploring the codebase, read `docs/agents/domain.md`.
+- **Issue tracker**: GitHub Issues for `petohorvath/nixos-registry`; PRs as a request surface: no.
+- **Triage labels**: the five default triage roles (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`).
+- **Domain docs**: single-context layout with root `GLOSSARY.md` and `docs/adr/`.
